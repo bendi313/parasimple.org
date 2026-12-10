@@ -1,2 +1,6 @@
+# ParaSimple est ouvert aux moteurs de recherche depuis le 10 décembre 2026.
+# Les sujets délicats pas encore relus restent hors des résultats par une balise « noindex » dans leur page.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://parasimple.org/sitemap-index.xml
