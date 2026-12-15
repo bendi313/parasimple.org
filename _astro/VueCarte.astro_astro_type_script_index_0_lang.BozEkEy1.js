@@ -3,7 +3,7 @@ import{i as e,n as t,t as n}from"./filtres.CcAuwGsJ.js";function r(e,t){return e
       <span class="pastille" data-statut="${e.statut}">${$(t.statuts[e.statut]??e.statut)}</span>
       ${e.categories.map(e=>`<span class="pastille sans-point theme" data-categorie="${e}">${$(t.categories[e]??e)}</span>`).join(``)}
     </div>
-    ${e.vignette?`<a class="vignette-panneau" href="${e.url}"><img src="${e.vignette}" alt="" loading="lazy" decoding="async"></a>`:``}
+    ${e.vignette?`<a class="vignette-panneau" href="${e.url}" data-zoom-pc="${e.vignette.replace(/-v\.webp$/,`.webp`)}" data-zoom-legende="${$(e.titre)}"><img src="${e.vignette}" alt="" loading="lazy" decoding="async"></a>`:``}
     <h3>${$(e.titre)}</h3>
     ${r?`<div class="origine-panneau">${$(r)}</div>`:``}
     <p class="resume-panneau">${$(e.resume)}</p>
